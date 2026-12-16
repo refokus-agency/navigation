@@ -23,3 +23,12 @@ updates:
         update-types:
           - "minor"
           - "patch"
+  # Keeps the SHA-pinned refokus-agency/platform reusable workflows (and their
+  # version comments) current.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+    open-pull-requests-limit: 5
